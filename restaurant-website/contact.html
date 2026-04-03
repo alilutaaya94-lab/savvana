@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact & Reservations | Savannah Bites Restaurant – Kampala</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Nunito:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+  <link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-savannah">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-logo" href="index.html">Savannah Bites<span>Restaurant · Kampala</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarMain">
+        <ul class="navbar-nav gap-1 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><button class="btn btn-savannah btn-sm" data-bs-toggle="modal" data-bs-target="#reserveModal">Reserve a Table</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background-image:linear-gradient(rgba(42,18,0,0.80),rgba(42,18,0,0.80)),url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=80');padding:120px 0 80px">
+    <div class="container">
+      <div class="hero-eyebrow justify-content-center" style="color:#FFFFFF"><span style="background:#FFFFFF"></span>We'd Love to Host You<span style="background:#FFFFFF"></span></div>
+      <h1 class="reveal" style="color:#FFFFFF">Reserve & <em style="color:var(--gold);font-style:italic">Contact</em></h1>
+      <p class="reveal" style="color:#FFFFFF">Book a table, ask a question, or just say hello. We're always glad to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+
+        <!-- ── LEFT: Info Card ── -->
+        <div class="col-lg-5 reveal">
+          <div class="contact-info-card">
+            <h2 class="contact-info-title">Find Us</h2>
+            <p class="contact-info-sub">
+              Nestled in the heart of Kampala's Kololo Hill, Savannah Bites is your escape
+              from the city's bustle into a world of flavour and warmth.
+            </p>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <div class="contact-detail-label">Address</div>
+                <div class="contact-detail-value">Plot 14, Kololo Hill Drive<br>Kampala, Uganda</div>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="bi bi-telephone-fill"></i></div>
+              <div>
+                <div class="contact-detail-label">Phone</div>
+                <div class="contact-detail-value">
+                  <a href="tel:+256700123456" style="color:inherit">+256 700 123 456</a><br>
+                  <a href="tel:+256780987654" style="color:inherit">+256 780 987 654</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="bi bi-envelope-fill"></i></div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <div class="contact-detail-value">
+                  <a href="mailto:hello@savannahbites.ug" style="color:var(--gold)">hello@savannahbites.ug</a><br>
+                  <a href="mailto:reservations@savannahbites.ug" style="color:var(--gold)">reservations@savannahbites.ug</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <a href="https://wa.me/256758092859" class="contact-detail-link">
+                <div class="contact-detail-icon"><i class="bi bi-whatsapp"></i></div>
+                <div>
+                  <div class="contact-detail-label">WhatsApp</div>
+                  <div class="contact-detail-value">+256 758 092 859<br><small style="color:rgba(253,246,227,0.5)">Quick bookings & enquiries</small></div>
+                </div>
+              </a>
+            </div>
+
+            <!-- Opening Hours -->
+            <div style="border-top:1px solid rgba(200,134,10,0.2);padding-top:1.5rem;margin-top:0.5rem">
+              <div class="contact-detail-label mb-3"><i class="bi bi-clock me-2"></i>Opening Hours</div>
+              <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">11:00 AM – 10:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">9:00 AM – 11:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time">9:00 AM – 10:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Public Holidays</span><span class="hours-time">10:00 AM – 9:00 PM</span></div>
+            </div>
+
+            <!-- Social -->
+            <div style="margin-top:2rem">
+              <div class="contact-detail-label mb-3">Follow Us</div>
+              <div class="footer-social">
+                <a href="#" class="social-btn" title="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="social-btn" title="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="social-btn" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+                <a href="https://wa.me/256758092859" class="social-btn" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                <a href="#" class="social-btn" title="TikTok"><i class="bi bi-tiktok"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── RIGHT: Reservation Form ── -->
+        <div class="col-lg-7 reveal reveal-delay-2">
+          <div class="contact-card">
+            <p class="section-eyebrow">Book Your Experience</p>
+            <h2 style="font-family:'Playfair Display',serif;color:var(--brown-dark);margin-bottom:.5rem">
+              Make a <em style="color:var(--gold)">Reservation</em>
+            </h2>
+            <p class="text-muted mb-4" style="font-size:.9rem;line-height:1.7">
+              Fill in the form below and we'll confirm your table within 2 hours.
+              For large groups (10+), please call us directly.
+            </p>
+
+            <!-- Success state -->
+            <div id="formSuccess" class="success-message" style="display:none">
+              <i class="bi bi-check-circle-fill d-block" style="font-size:3rem;color:#2D5016;margin-bottom:1rem"></i>
+              <h4 style="font-family:'Playfair Display',serif;color:var(--brown-dark)">Reservation Sent! 🎉</h4>
+              <p style="color:var(--text-mid);margin-top:.5rem">
+                Thank you! We'll confirm your table by email within 2 hours.<br>
+                We can't wait to welcome you to Savannah Bites.
+              </p>
+              <a href="index.html" class="btn btn-savannah mt-3"><i class="bi bi-house me-2"></i>Back to Home</a>
+            </div>
+
+            <!-- Reservation Form -->
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="cName">Full Name *</label>
+                  <input type="text" class="form-control" id="cName" placeholder="e.g. Sarah Nakato"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="cEmail">Email Address *</label>
+                  <input type="email" class="form-control" id="cEmail" placeholder="sarah@example.com"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="cPhone">Phone Number</label>
+                  <div class="input-group">
+                    <span class="input-group-text" style="background:var(--cream-dark);border:2px solid var(--cream-dark);font-size:.85rem">🇺🇬 +256</span>
+                    <input type="tel" class="form-control" id="cPhone" placeholder="700 000 000"/>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="cPeople">Number of People *</label>
+                  <input type="number" class="form-control" id="cPeople" min="1" max="50" placeholder="e.g. 4"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="cDate">Reservation Date *</label>
+                  <input type="date" class="form-control" id="cDate"/>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="cTime">Preferred Time *</label>
+                  <select class="form-select" id="cTime">
+                    <option value="">Choose a time slot</option>
+                    <optgroup label="Lunch">
+                      <option>11:00 AM – 12:00 PM</option>
+                      <option>12:00 PM – 1:00 PM</option>
+                      <option>1:00 PM – 2:00 PM</option>
+                      <option>2:00 PM – 3:00 PM</option>
+                    </optgroup>
+                    <optgroup label="Dinner">
+                      <option>6:00 PM – 7:00 PM</option>
+                      <option>7:00 PM – 8:00 PM</option>
+                      <option>8:00 PM – 9:00 PM</option>
+                      <option>9:00 PM – 10:00 PM</option>
+                    </optgroup>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="cOccasion">Occasion (Optional)</label>
+                  <select class="form-select" id="cOccasion">
+                    <option value="">Select if applicable</option>
+                    <option>Birthday Celebration</option>
+                    <option>Anniversary Dinner</option>
+                    <option>Business Lunch / Dinner</option>
+                    <option>Family Gathering</option>
+                    <option>Romantic Date</option>
+                    <option>Corporate Event</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="cMessage">Special Requests or Message</label>
+                  <textarea class="form-control" id="cMessage" rows="3"
+                    placeholder="Dietary requirements, seating preferences, special decorations, allergies..."></textarea>
+                </div>
+
+                <!-- Checkbox -->
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="cNewsletter"/>
+                    <label class="form-check-label" for="cNewsletter" style="font-size:.88rem;color:var(--text-light)">
+                      Subscribe to our newsletter for exclusive offers and new menu alerts
+                    </label>
+                  </div>
+                </div>
+
+                <div class="col-12 mt-2">
+                  <button type="submit" class="btn btn-savannah w-100" style="padding:16px">
+                    <i class="bi bi-calendar-check me-2"></i>
+                    Send Reservation Request
+                  </button>
+                  <p class="text-center text-muted mt-3" style="font-size:.8rem">
+                    <i class="bi bi-shield-check me-1" style="color:var(--gold)"></i>
+                    Your information is secure and will never be shared with third parties.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Map -->
+          <div class="map-placeholder mt-4 reveal">
+            <!-- Google Maps embed for Kololo Hill, Kampala -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7583!2d32.5899!3d0.3136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb6e1f1e87c1%3A0x2b8a47ea17b3bd5e!2sKololo%2C%20Kampala%2C%20Uganda!5e0!3m2!1sen!2sug!4v1700000000000!5m2!1sen!2sug"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Savannah Bites Location – Kololo Hill, Kampala"
+              style="width:100%;height:100%;border:none;border-radius:16px">
+            </iframe>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section style="padding:80px 0;background:var(--cream-dark)">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Got Questions?</p>
+        <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden reveal">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"
+                  style="font-family:'Playfair Display',serif;font-size:1.05rem;background:var(--white);color:var(--brown-dark)">
+                  Do I need a reservation to dine at Savannah Bites?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted" style="background:var(--white)">
+                  Reservations are strongly recommended, especially on weekends and public holidays.
+                  Walk-ins are welcome for lunch on weekdays subject to availability.
+                  Groups of 6 or more must always book in advance.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden reveal reveal-delay-1">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2"
+                  style="font-family:'Playfair Display',serif;font-size:1.05rem;background:var(--white);color:var(--brown-dark)">
+                  Do you cater for dietary restrictions?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted" style="background:var(--white)">
+                  Yes! We have a dedicated vegetarian and vegan menu. Please inform us of any allergies
+                  (gluten, nuts, dairy, etc.) when reserving or upon arrival. Our chefs are trained
+                  to accommodate most dietary needs.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden reveal reveal-delay-2">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3"
+                  style="font-family:'Playfair Display',serif;font-size:1.05rem;background:var(--white);color:var(--brown-dark)">
+                  Can I host a private event or party?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted" style="background:var(--white)">
+                  Absolutely. We offer exclusive buyout of our garden terrace or private dining room for
+                  events from 20 to 120 guests. Contact us at events@savannahbites.ug for our
+                  events package and pricing.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden reveal reveal-delay-3">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4"
+                  style="font-family:'Playfair Display',serif;font-size:1.05rem;background:var(--white);color:var(--brown-dark)">
+                  Is there parking available?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted" style="background:var(--white)">
+                  Yes, we have a free private car park for up to 40 vehicles. We also have secure
+                  motorcycle parking. Boda-boda and taxi drop-off is available at our main entrance
+                  on Kololo Hill Drive.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-savannah">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">Savannah Bites</div>
+          <div class="footer-tagline">Restaurant · Kampala, Uganda</div>
+          <p class="footer-desc">Where African heritage meets contemporary dining. Open seven days a week.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://wa.me/256758092859" class="social-btn"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Navigate</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Menu</h6>
+          <ul class="footer-links">
+            <li><a href="menu.html">Starters</a></li><li><a href="menu.html">Main Dishes</a></li>
+            <li><a href="menu.html">Vegetarian</a></li><li><a href="menu.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Find Us</h6>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i><span>Plot 14, Kololo Hill Drive, Kampala, Uganda</span></div>
+          <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i><span>+256 700 123 456</span></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i><span>hello@savannahbites.ug</span></div>
+          <div class="footer-contact-item"><i class="bi bi-clock-fill"></i><span>Mon–Fri: 11am – 10pm | Sat–Sun: 9am – 11pm</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p class="mb-0">&copy; 2025 Savannah Bites Restaurant. All rights reserved. Crafted with <i class="bi bi-heart-fill" style="color:var(--gold)"></i> in Kampala, Uganda.</p></div>
+    </div>
+  </footer>
+
+  <!-- MODAL (also accessible from navbar) -->
+  <div class="modal fade" id="reserveModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" style="font-family:'Playfair Display',serif;color:var(--gold)"><i class="bi bi-calendar-heart me-2"></i>Quick Reserve</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted text-center mb-4">Use the form below or scroll down to fill our full reservation form.</p>
+          <div id="modalSuccess" class="success-message text-center py-4" style="display:none">
+            <i class="bi bi-check-circle-fill d-block mb-3" style="font-size:3rem;color:#2D5016"></i>
+            <h4 style="font-family:'Playfair Display',serif">Reservation Confirmed!</h4>
+            <p class="text-muted mt-2">We'll send a confirmation shortly!</p>
+            <button class="btn btn-savannah mt-3" data-bs-dismiss="modal">Close</button>
+          </div>
+          <form id="reserveForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label">Full Name *</label><input type="text" class="form-control" id="rName" placeholder="John Mukasa"/></div>
+              <div class="col-md-6"><label class="form-label">Email *</label><input type="email" class="form-control" id="rEmail" placeholder="you@example.com"/></div>
+              <div class="col-md-6"><label class="form-label">Phone *</label><input type="tel" class="form-control" id="rPhone" placeholder="+256 700 000 000"/></div>
+              <div class="col-md-6"><label class="form-label">Guests *</label><input type="number" class="form-control" id="rGuests" min="1" max="20" placeholder="2"/></div>
+              <div class="col-md-6"><label class="form-label">Date *</label><input type="date" class="form-control" id="rDate"/></div>
+              <div class="col-md-6"><label class="form-label">Time *</label>
+                <select class="form-select" id="rTime"><option value="">Select time</option><option>11:00 AM – 12:00 PM</option><option>12:00 PM – 1:00 PM</option><option>6:00 PM – 7:00 PM</option><option>7:00 PM – 8:00 PM</option></select>
+              </div>
+              <div class="col-12"><label class="form-label">Special Requests</label><textarea class="form-control" id="rNotes" rows="2" placeholder="Any dietary needs..."></textarea></div>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer gap-2">
+          <button type="button" class="btn btn-savannah-outline" style="color:#555;border-color:#ccc" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-savannah" form="reserveForm"><i class="bi bi-check-lg me-2"></i>Confirm Reservation</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode"><i class="bi bi-moon-stars-fill"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

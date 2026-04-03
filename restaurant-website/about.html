@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Savannah Bites Restaurant – Kampala</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Nunito:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+  <link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-savannah">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-logo" href="index.html">
+        Savannah Bites
+        <span>Restaurant · Kampala</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarMain">
+        <ul class="navbar-nav gap-1 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-savannah btn-sm" data-bs-toggle="modal" data-bs-target="#reserveModal">
+              Reserve a Table
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background-image:linear-gradient(rgba(42,18,0,0.78),rgba(42,18,0,0.78)),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80')">
+    <div class="container">
+      <div class="hero-eyebrow justify-content-center" style="color:var(--gold)">
+        <span style="background:var(--gold)"></span>
+        Est. 2018 · Kampala, Uganda
+        <span style="background:var(--gold)"></span>
+      </div>
+      <h1 class="reveal">Our <em style="color:var(--gold);font-style:italic">Story</em></h1>
+      <p class="reveal">Rooted in tradition, crafted with passion.</p>
+    </div>
+  </section>
+
+  <!-- STORY SECTION -->
+  <section class="about-story-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <div class="position-relative d-inline-block w-100">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+                 class="about-img" alt="Savannah Bites Restaurant Interior"/>
+            <!-- Accent block -->
+            <div style="
+              position:absolute; bottom:-16px; right:-16px;
+              width:160px; height:160px;
+              border:4px solid var(--gold); border-radius:16px; z-index:-1;
+            "></div>
+            <!-- Year badge -->
+            <div style="
+              position:absolute; top:24px; left:-20px;
+              background:var(--gold); color:var(--brown-dark);
+              padding:14px 18px; border-radius:12px;
+              font-family:'Playfair Display',serif; font-weight:900;
+              font-size:1rem; text-align:center;
+              box-shadow:0 8px 24px rgba(200,134,10,0.4);
+            ">
+              <div style="font-size:2rem;line-height:1">7</div>
+              Years of<br>Excellence
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal reveal-delay-2">
+          <p class="section-eyebrow">Who We Are</p>
+          <h2 class="section-title mb-4">A Table Born from <em>Ugandan Heritage</em></h2>
+          <p class="text-muted lh-lg mb-4">
+            Savannah Bites was founded in 2018 by Chef Harriet Nakato and her husband James,
+            born from a dream to celebrate Uganda's incredible culinary heritage. Growing up in
+            the countryside of Mbarara, Harriet learned to cook beside her grandmother — using
+            freshly harvested matoke, hand-ground groundnuts, and fish pulled straight from
+            Lake Victoria.
+          </p>
+          <p class="text-muted lh-lg mb-4">
+            What began as a small family kitchen in Ntinda has grown into one of Kampala's
+            most beloved dining destinations. Every recipe honours tradition while embracing
+            the creativity of contemporary African cuisine — from our signature Nyama Choma to
+            our celebrated continental specials.
+          </p>
+          <p class="text-muted lh-lg mb-4">
+            Today, Savannah Bites seats over 120 guests across our garden terrace and indoor
+            dining room, welcoming families, business guests, and travellers from around the world.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="menu.html" class="btn btn-savannah">
+              <i class="bi bi-book me-2"></i>View Our Menu
+            </a>
+            <a href="contact.html" class="btn btn-savannah-dark">
+              <i class="bi bi-calendar-check me-2"></i>Book a Table
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION & VALUES -->
+  <section style="padding:80px 0;background:var(--cream-dark)">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What Drives Us</p>
+        <h2 class="section-title">Our Mission <em>& Values</em></h2>
+        <div class="section-divider">
+          <span></span><i class="bi bi-heart-fill"></i><span></span>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 reveal">
+          <div class="value-card">
+            <div class="value-icon"><i class="bi bi-leaf"></i></div>
+            <h4 style="font-family:'Playfair Display',serif;color:var(--brown-dark);margin-bottom:.75rem">Farm to Table</h4>
+            <p class="text-muted small lh-lg">
+              We partner with local Ugandan farmers to source the freshest seasonal
+              ingredients — supporting communities while ensuring quality in every bite.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-1">
+          <div class="value-card">
+            <div class="value-icon"><i class="bi bi-people"></i></div>
+            <h4 style="font-family:'Playfair Display',serif;color:var(--brown-dark);margin-bottom:.75rem">Community First</h4>
+            <p class="text-muted small lh-lg">
+              Over 90% of our team are Kampala locals. We invest in training, fair wages,
+              and creating careers — not just jobs.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-2">
+          <div class="value-card">
+            <div class="value-icon"><i class="bi bi-globe-africa"></i></div>
+            <h4 style="font-family:'Playfair Display',serif;color:var(--brown-dark);margin-bottom:.75rem">Cultural Pride</h4>
+            <p class="text-muted small lh-lg">
+              We celebrate Africa's diversity through food — from Ugandan staples to
+              West African suya, East African pilau, and North African tagine influences.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-1">
+          <div class="value-card">
+            <div class="value-icon"><i class="bi bi-star"></i></div>
+            <h4 style="font-family:'Playfair Display',serif;color:var(--brown-dark);margin-bottom:.75rem">Excellence Always</h4>
+            <p class="text-muted small lh-lg">
+              From the warmth of our welcome to the garnish on your plate, we pursue
+              perfection in every detail of the dining experience.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-2">
+          <div class="value-card">
+            <div class="value-icon"><i class="bi bi-recycle"></i></div>
+            <h4 style="font-family:'Playfair Display',serif;color:var(--brown-dark);margin-bottom:.75rem">Sustainability</h4>
+            <p class="text-muted small lh-lg">
+              Zero single-use plastics, composting kitchen waste, and solar energy on
+              our rooftop — we cook clean, inside and out.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-3">
+          <div class="value-card">
+            <div class="value-icon"><i class="bi bi-emoji-smile"></i></div>
+            <h4 style="font-family:'Playfair Display',serif;color:var(--brown-dark);margin-bottom:.75rem">Joy in Every Meal</h4>
+            <p class="text-muted small lh-lg">
+              Food is love. We believe every meal should leave you happier than when
+              you arrived — that's our ultimate measure of success.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM / CHEFS -->
+  <section style="padding:100px 0">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">The People Behind the Magic</p>
+        <h2 class="section-title">Meet Our <em>Team</em></h2>
+        <div class="section-divider">
+          <span></span><i class="bi bi-person-badge"></i><span></span>
+        </div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="chef-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80"
+                 class="chef-img" alt="Chef Harriet Nakato"/>
+            <div class="chef-card-body">
+              <h4 class="chef-name">Chef Harriet Nakato</h4>
+              <p class="chef-role mb-2">Executive Chef & Co-Founder</p>
+              <p class="text-muted small">
+                Trained in Nairobi and London, Harriet blends traditional Ugandan
+                techniques with modern culinary artistry.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal reveal-delay-1">
+          <div class="chef-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+                 class="chef-img" alt="Chef Samuel Opio"/>
+            <div class="chef-card-body">
+              <h4 class="chef-name">Chef Samuel Opio</h4>
+              <p class="chef-role mb-2">Head of Grills & Continental</p>
+              <p class="text-muted small">
+                Samuel's Nyama Choma has won three regional awards.
+                His fire-cooking skills are legendary in Kampala.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal reveal-delay-2">
+          <div class="chef-card">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80"
+                 class="chef-img" alt="Grace Namukasa"/>
+            <div class="chef-card-body">
+              <h4 class="chef-name">Grace Namukasa</h4>
+              <p class="chef-role mb-2">Pastry Chef & Desserts</p>
+              <p class="text-muted small">
+                Grace studied patisserie in Paris and brings a touch of
+                French elegance to East African dessert traditions.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal reveal-delay-3">
+          <div class="chef-card">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80"
+                 class="chef-img" alt="James Ssekiziyivu"/>
+            <div class="chef-card-body">
+              <h4 class="chef-name">James Ssekiziyivu</h4>
+              <p class="chef-role mb-2">Restaurant Manager & Co-Founder</p>
+              <p class="text-muted small">
+                James ensures every guest feels at home. His hospitality
+                philosophy shapes the entire Savannah Bites experience.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal reveal-delay-4">
+          <div class="chef-card">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80"
+                 class="chef-img" alt="Ali Amonge"/>
+            <div class="chef-card-body">
+              <h4 class="chef-name">Ali Amonge</h4>
+              <p class="chef-role mb-2">Operations Manager</p>
+              <p class="text-muted small">
+                Ali oversees daily operations and ensures smooth service.
+                His attention to detail keeps Savannah Bites running flawlessly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-savannah">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">Savannah Bites</div>
+          <div class="footer-tagline">Restaurant · Kampala, Uganda</div>
+          <p class="footer-desc">Where African heritage meets contemporary dining. Open seven days a week in the heart of Kampala.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://wa.me/256758092859" class="social-btn"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Navigate</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Menu</h6>
+          <ul class="footer-links">
+            <li><a href="menu.html">Starters</a></li>
+            <li><a href="menu.html">Main Dishes</a></li>
+            <li><a href="menu.html">Vegetarian</a></li>
+            <li><a href="menu.html">Drinks</a></li>
+            <li><a href="menu.html">Desserts</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Find Us</h6>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i><span>Plot 14, Kololo Hill Drive,<br>Kampala, Uganda</span></div>
+          <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i><span>+256 700 123 456</span></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i><span>hello@savannahbites.ug</span></div>
+          <div class="footer-contact-item"><i class="bi bi-clock-fill"></i><span>Mon–Fri: 11am – 10pm<br>Sat–Sun: 9am – 11pm</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2025 Savannah Bites Restaurant. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal fade" id="reserveModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" style="font-family:'Playfair Display',serif;color:var(--gold)">
+            <i class="bi bi-calendar-heart me-2"></i>Reserve a Table
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div id="modalSuccess" class="success-message text-center py-4" style="display:none">
+            <i class="bi bi-check-circle-fill d-block mb-3" style="font-size:3rem;color:#2D5016"></i>
+            <h4 style="font-family:'Playfair Display',serif">Reservation Confirmed!</h4>
+            <p class="text-muted mt-2">We'll send a confirmation shortly. See you at Savannah Bites!</p>
+            <button class="btn btn-savannah mt-3" data-bs-dismiss="modal">Close</button>
+          </div>
+          <form id="reserveForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label">Full Name *</label><input type="text" class="form-control" id="rName" placeholder="John Mukasa"/></div>
+              <div class="col-md-6"><label class="form-label">Email *</label><input type="email" class="form-control" id="rEmail" placeholder="you@example.com"/></div>
+              <div class="col-md-6"><label class="form-label">Phone *</label><input type="tel" class="form-control" id="rPhone" placeholder="+256 700 000 000"/></div>
+              <div class="col-md-6"><label class="form-label">Guests *</label><input type="number" class="form-control" id="rGuests" min="1" max="20" placeholder="2"/></div>
+              <div class="col-md-6"><label class="form-label">Date *</label><input type="date" class="form-control" id="rDate"/></div>
+              <div class="col-md-6"><label class="form-label">Time *</label>
+                <select class="form-select" id="rTime">
+                  <option value="">Select time</option>
+                  <option>11:00 AM – 12:00 PM</option><option>12:00 PM – 1:00 PM</option>
+                  <option>6:00 PM – 7:00 PM</option><option>7:00 PM – 8:00 PM</option>
+                </select>
+              </div>
+              <div class="col-12"><label class="form-label">Special Requests</label><textarea class="form-control" id="rNotes" rows="2" placeholder="Any dietary needs or special occasions..."></textarea></div>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer gap-2">
+          <button type="button" class="btn btn-savannah-outline" style="color:#555;border-color:#ccc" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-savannah" form="reserveForm"><i class="bi bi-check-lg me-2"></i>Confirm Reservation</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode"><i class="bi bi-moon-stars-fill"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

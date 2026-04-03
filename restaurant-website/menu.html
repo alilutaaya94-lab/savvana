@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu | Savannah Bites Restaurant – Kampala</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Nunito:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+  <link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-savannah">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-logo" href="index.html">Savannah Bites<span>Restaurant · Kampala</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarMain">
+        <ul class="navbar-nav gap-1 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><button class="btn btn-savannah btn-sm" data-bs-toggle="modal" data-bs-target="#reserveModal">Reserve a Table</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background-image:linear-gradient(rgba(42,18,0,0.80),rgba(42,18,0,0.80)),url('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=1600&q=80')">
+    <div class="container">
+      <div class="hero-eyebrow justify-content-center" style="color:var(--gold)"><span style="background:var(--gold)"></span>Seasonal & Fresh<span style="background:var(--gold)"></span></div>
+      <h1 class="reveal">Our <em style="color:var(--gold);font-style:italic">Menu</em></h1>
+      <p class="reveal">Every dish crafted with love, local produce, and a pinch of adventure.</p>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section class="menu-section">
+    <div class="container">
+      <!-- Tab Nav -->
+      <div class="text-center mb-5 reveal">
+        <ul class="nav menu-tabs justify-content-center flex-wrap gap-2" id="menuTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="starters-tab" data-bs-toggle="tab" data-bs-target="#starters" type="button" role="tab">
+              <i class="bi bi-egg-fried me-1"></i> Starters
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="mains-tab" data-bs-toggle="tab" data-bs-target="#mains" type="button" role="tab">
+              <i class="bi bi-basket me-1"></i> Main Dishes
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="vegetarian-tab" data-bs-toggle="tab" data-bs-target="#vegetarian" type="button" role="tab">
+              <i class="bi bi-leaf me-1"></i> Vegetarian
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="drinks-tab" data-bs-toggle="tab" data-bs-target="#drinks" type="button" role="tab">
+              <i class="bi bi-cup-straw me-1"></i> Drinks
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="desserts-tab" data-bs-toggle="tab" data-bs-target="#desserts" type="button" role="tab">
+              <i class="bi bi-cake2 me-1"></i> Desserts
+            </button>
+          </li>
+        </ul>
+        <div class="menu-divider">
+          <div class="divider-line"></div>
+          <div class="divider-icon">
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <div class="divider-line"></div>
+        </div>
+      </div>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="menuTabContent">
+
+        <!-- ─── STARTERS ─── -->
+        <div class="tab-pane fade show active" id="starters" role="tabpanel">
+          <div class="row g-3">
+            <div class="col-12 reveal">
+              <div class="menu-item-card">
+                <img src="image/beef.png" class="menu-item-img" alt="Samosa"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div>
+                      <span class="menu-item-name">Savannah Samosas</span>
+                      <span class="badge-popular">Popular</span>
+                    </div>
+                    <span class="menu-item-price">UGX 12,000</span>
+                  </div>
+                  <p class="menu-item-desc">Crispy golden pastry filled with spiced beef mince or lentils, served with tamarind chutney and fresh kachumbari salsa. Served as 3 pieces.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-1">
+              <div class="menu-item-card">
+                <img src="image/fookk.png" class="menu-item-img" alt="Rolex"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div>
+                      <span class="menu-item-name">Ugandan Rolex</span>
+                      <span class="badge-popular">Popular</span>
+                    </div>
+                    <span class="menu-item-price">UGX 15,000</span>
+                  </div>
+                  <p class="menu-item-desc">Freshly rolled chapati with eggs, tomatoes, onions, cabbage and peppers. Uganda's beloved street food — elevated.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-2">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Soup"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Matoke Groundnut Soup</span><span class="badge-vegan">Vegan</span></div>
+                    <span class="menu-item-price">UGX 18,000</span>
+                  </div>
+                  <p class="menu-item-desc">Rich, velvety peanut broth with simmered plantain, garden vegetables, and aromatic spices. Served with a warm chapati.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-3">
+              <div class="menu-item-card">
+                <img src="image/hen.png" class="menu-item-img" alt="Wings"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Peri-Peri Chicken Wings</span><span class="badge-spicy">Spicy</span></div>
+                    <span class="menu-item-price">UGX 22,000</span>
+                  </div>
+                  <p class="menu-item-desc">Six flame-kissed wings marinated in our house Peri-Peri sauce, served with cooling avocado dip and lemon wedge.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── MAINS ─── -->
+        <div class="tab-pane fade" id="mains" role="tabpanel">
+          <div class="row g-3">
+            <div class="col-12 reveal">
+              <div class="menu-item-card">
+                <img src="image/beef.png" class="menu-item-img" alt="Nyama Choma"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Savannah Nyama Choma</span><span class="badge-popular">Chef's Pick</span></div>
+                    <span class="menu-item-price">UGX 45,000</span>
+                  </div>
+                  <p class="menu-item-desc">Slow-charcoal-grilled beef short ribs marinated 24 hours in our signature spice blend. Served with ugali, kachumbari, and roasted plantain.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-1">
+              <div class="menu-item-card">
+                <img src="image/hen.png" class="menu-item-img" alt="Tilapia"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Lake Victoria Tilapia</span><span class="badge-popular">Popular</span></div>
+                    <span class="menu-item-price">UGX 38,000</span>
+                  </div>
+                  <p class="menu-item-desc">Fresh whole tilapia, fried golden or oven-baked with lemon-herb butter, served with seasoned fries and garden salad.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-2">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Matoke Stew"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Matoke & Goat Stew</span></div>
+                    <span class="menu-item-price">UGX 32,000</span>
+                  </div>
+                  <p class="menu-item-desc">Slow-braised tender goat with green banana in a tomato-based stew richly spiced with cumin, coriander, and fresh ginger.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-3">
+              <div class="menu-item-card">
+                <img src="image/fookk.png" class="menu-item-img" alt="Chicken"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Roasted Half Chicken</span><span class="badge-spicy">Spicy</span></div>
+                    <span class="menu-item-price">UGX 35,000</span>
+                  </div>
+                  <p class="menu-item-desc">Free-range half chicken roasted with garlic, rosemary, and chilli. Served with mashed sweet potato and seasonal greens.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Rice Pilau"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">East African Pilau</span><span class="badge-popular">Popular</span></div>
+                    <span class="menu-item-price">UGX 28,000</span>
+                  </div>
+                  <p class="menu-item-desc">Fragrant basmati rice slow-cooked with whole spices, caramelised onion, and your choice of beef or chicken. Served with raita.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── VEGETARIAN ─── -->
+        <div class="tab-pane fade" id="vegetarian" role="tabpanel">
+          <div class="row g-3">
+            <div class="col-12 reveal">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Salad"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Savannah Garden Salad</span><span class="badge-vegan">Vegan</span></div>
+                    <span class="menu-item-price">UGX 18,000</span>
+                  </div>
+                  <p class="menu-item-desc">Seasonal leafy greens, avocado, roasted cashews, cherry tomatoes, with a tamarind-honey dressing. Topped with pumpkin seeds.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-1">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Veg Curry"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Luwombo Vegetable Pot</span><span class="badge-vegan">Vegan</span><span class="badge-popular">Popular</span></div>
+                    <span class="menu-item-price">UGX 24,000</span>
+                  </div>
+                  <p class="menu-item-desc">Traditional steamed vegetable stew cooked in banana leaves — aubergine, mushrooms, groundnuts. A Ugandan classic reimagined.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-2">
+              <div class="menu-item-card">
+                <img src="image/fookk.png" class="menu-item-img" alt="Chapati Wrap"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Vegan Rolex Wrap</span><span class="badge-vegan">Vegan</span></div>
+                    <span class="menu-item-price">UGX 14,000</span>
+                  </div>
+                  <p class="menu-item-desc">Our classic rolex with scrambled tofu, spiced chickpeas, avocado, and fresh chilli. Wrapped in a soft chapati.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── DRINKS ─── -->
+        <div class="tab-pane fade" id="drinks" role="tabpanel">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="row g-3">
+                <div class="col-12 reveal">
+                  <div class="menu-item-card">
+                    <img src="image/food.png" class="menu-item-img" alt="Juice"/>
+                    <div class="menu-item-body">
+                      <div class="menu-item-top">
+                        <div><span class="menu-item-name">Fresh Passion Juice</span><span class="badge-popular">Popular</span></div>
+                        <span class="menu-item-price">UGX 8,000</span>
+                      </div>
+                      <p class="menu-item-desc">Fresh-pressed passion fruit blended with a hint of ginger and a squeeze of lime. Served chilled.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 reveal reveal-delay-1">
+                  <div class="menu-item-card">
+                    <img src="image/food.png" class="menu-item-img" alt="Smoothie"/>
+                    <div class="menu-item-body">
+                      <div class="menu-item-top">
+                        <div><span class="menu-item-name">Savannah Sunset Smoothie</span></div>
+                        <span class="menu-item-price">UGX 12,000</span>
+                      </div>
+                      <p class="menu-item-desc">Mango, pineapple, banana, and coconut milk blended into a tropical treat. Topped with toasted coconut.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="row g-3">
+                <div class="col-12 reveal reveal-delay-2">
+                  <div class="menu-item-card">
+                    <img src="image/food.png" class="menu-item-img" alt="Tea"/>
+                    <div class="menu-item-body">
+                      <div class="menu-item-top">
+                        <div><span class="menu-item-name">Ugandan Spiced Chai</span></div>
+                        <span class="menu-item-price">UGX 7,000</span>
+                      </div>
+                      <p class="menu-item-desc">Rich black tea from Fort Portal brewed with cardamom, cinnamon, ginger, and fresh whole milk. Served in a clay mug.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 reveal reveal-delay-3">
+                  <div class="menu-item-card">
+                    <img src="image/food.png" class="menu-item-img" alt="Cocktail"/>
+                    <div class="menu-item-body">
+                      <div class="menu-item-top">
+                        <div><span class="menu-item-name">Nile Special Mocktail</span><span class="badge-popular">Popular</span></div>
+                        <span class="menu-item-price">UGX 15,000</span>
+                      </div>
+                      <p class="menu-item-desc">Hibiscus, passion fruit, tamarind, and sparkling water garnished with mint and dried orange. A restaurant signature.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── DESSERTS ─── -->
+        <div class="tab-pane fade" id="desserts" role="tabpanel">
+          <div class="row g-3">
+            <div class="col-12 reveal">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Cake"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Groundnut Brittle Tart</span><span class="badge-popular">Popular</span></div>
+                    <span class="menu-item-price">UGX 16,000</span>
+                  </div>
+                  <p class="menu-item-desc">Buttery pastry shell filled with caramelised peanut brittle and dark chocolate ganache. Served warm with vanilla ice cream.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-1">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Mango Sorbet"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">East African Mango Sorbet</span><span class="badge-vegan">Vegan</span></div>
+                    <span class="menu-item-price">UGX 12,000</span>
+                  </div>
+                  <p class="menu-item-desc">Three scoops of hand-churned fresh mango sorbet with lime zest, served in a hollowed-out mango shell.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 reveal reveal-delay-2">
+              <div class="menu-item-card">
+                <img src="image/food.png" class="menu-item-img" alt="Mandazi"/>
+                <div class="menu-item-body">
+                  <div class="menu-item-top">
+                    <div><span class="menu-item-name">Cinnamon Mandazi & Dip</span></div>
+                    <span class="menu-item-price">UGX 10,000</span>
+                  </div>
+                  <p class="menu-item-desc">Fluffy East African fried dough spiced with cardamom and cinnamon, dusted with icing sugar. Served with passionfruit cream.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /tab-content -->
+
+      <!-- Reservation CTA -->
+      <div class="text-center mt-5 py-5 reveal menu-cta" style="background:linear-gradient(135deg, rgba(42,18,0,0.05) 0%, rgba(200,134,10,0.08) 100%);border-radius:25px;border:1px solid rgba(200,134,10,0.1);position:relative;overflow:hidden">
+        <div class="cta-decoration">
+          <div class="decoration-circle"></div>
+          <div class="decoration-circle"></div>
+          <div class="decoration-circle"></div>
+        </div>
+        <p class="section-eyebrow" style="color:var(--gold)">Ready to Dine?</p>
+        <h3 style="font-family:'Playfair Display',serif;color:var(--brown-dark);font-size:2rem" class="mb-3">
+          Come taste the <em style="color:var(--gold);font-style:italic;background:linear-gradient(135deg,var(--gold),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Savannah</em>
+        </h3>
+        <p style="color:var(--text-mid);font-size:1.1rem;margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto">Experience authentic East African flavors in an elegant setting. Reserve your table today and embark on a culinary journey.</p>
+        <button class="btn btn-savannah btn-lg" data-bs-toggle="modal" data-bs-target="#reserveModal">
+          <i class="bi bi-calendar-heart me-2"></i>Reserve Your Table
+          <i class="bi bi-arrow-right ms-2"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-savannah">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">Savannah Bites</div>
+          <div class="footer-tagline">Restaurant · Kampala, Uganda</div>
+          <p class="footer-desc">Where African heritage meets contemporary dining.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://wa.me/256758092859" class="social-btn"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Navigate</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Menu</h6>
+          <ul class="footer-links">
+            <li><a href="#">Starters</a></li><li><a href="#">Main Dishes</a></li>
+            <li><a href="#">Vegetarian</a></li><li><a href="#">Drinks</a></li><li><a href="#">Desserts</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Find Us</h6>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i><span>Plot 14, Kololo Hill Drive, Kampala</span></div>
+          <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i><span>+256 700 123 456</span></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i><span>hello@savannahbites.ug</span></div>
+          <div class="footer-contact-item"><i class="bi bi-clock-fill"></i><span>Mon–Fri: 11am – 10pm | Sat–Sun: 9am – 11pm</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p class="mb-0">&copy; 2025 Savannah Bites Restaurant. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal fade" id="reserveModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" style="font-family:'Playfair Display',serif;color:var(--gold)"><i class="bi bi-calendar-heart me-2"></i>Reserve a Table</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div id="modalSuccess" class="success-message text-center py-4" style="display:none">
+            <i class="bi bi-check-circle-fill d-block mb-3" style="font-size:3rem;color:#2D5016"></i>
+            <h4 style="font-family:'Playfair Display',serif">Reservation Confirmed!</h4>
+            <p class="text-muted mt-2">We'll send a confirmation to your email shortly!</p>
+            <button class="btn btn-savannah mt-3" data-bs-dismiss="modal">Close</button>
+          </div>
+          <form id="reserveForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label">Full Name *</label><input type="text" class="form-control" id="rName" placeholder="John Mukasa"/></div>
+              <div class="col-md-6"><label class="form-label">Email *</label><input type="email" class="form-control" id="rEmail" placeholder="you@example.com"/></div>
+              <div class="col-md-6"><label class="form-label">Phone *</label><input type="tel" class="form-control" id="rPhone" placeholder="+256 700 000 000"/></div>
+              <div class="col-md-6"><label class="form-label">Guests *</label><input type="number" class="form-control" id="rGuests" min="1" max="20" placeholder="2"/></div>
+              <div class="col-md-6"><label class="form-label">Date *</label><input type="date" class="form-control" id="rDate"/></div>
+              <div class="col-md-6"><label class="form-label">Time *</label>
+                <select class="form-select" id="rTime"><option value="">Select time</option><option>11:00 AM – 12:00 PM</option><option>12:00 PM – 1:00 PM</option><option>6:00 PM – 7:00 PM</option><option>7:00 PM – 8:00 PM</option></select>
+              </div>
+              <div class="col-12"><label class="form-label">Special Requests</label><textarea class="form-control" id="rNotes" rows="2" placeholder="Any dietary needs..."></textarea></div>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer gap-2">
+          <button type="button" class="btn btn-savannah-outline" style="color:#555;border-color:#ccc" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-savannah" form="reserveForm"><i class="bi bi-check-lg me-2"></i>Confirm Reservation</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode"><i class="bi bi-moon-stars-fill"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
